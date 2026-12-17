@@ -341,7 +341,7 @@
     </div>
 
     <div class="alt-links">
-      <!--email_off--><p>Need direct support or have a general inquiry? Use the <a href="/contact.html">Contact page</a> or email <a href="mailto:info@jraltdinc.us">info@jraltdinc.us</a>.</p><!--/email_off-->
+      <!--email_off--><p>Need direct support or have a general inquiry? Use the <a href="/contact.html">Contact page</a>, email <a href="mailto:support@jraltdinc.us">support@jraltdinc.us</a> (support), or <a href="mailto:info@jraltdinc.us">info@jraltdinc.us</a> (general).</p><!--/email_off-->
     </div>
   </main>
 
@@ -392,12 +392,12 @@
             } else {
               var msg = (result.data && result.data.message) ? result.data.message : 'Something went wrong while sending your feedback.';
               statusEl.className = 'status error';
-              statusEl.textContent = msg + ' You can also email info@jraltdinc.us directly.';
+              statusEl.textContent = msg + ' You can also email support@jraltdinc.us or info@jraltdinc.us directly.';
             }
           })
           .catch(function () {
             statusEl.className = 'status error';
-            statusEl.textContent = 'Unable to send right now. Please try again or email info@jraltdinc.us directly.';
+            statusEl.textContent = 'Unable to send right now. Please try again or email support@jraltdinc.us or info@jraltdinc.us directly.';
           })
           .finally(function () {
             submitBtn.disabled = false;
