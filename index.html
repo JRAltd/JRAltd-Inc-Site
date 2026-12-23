@@ -2,12 +2,12 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>JRAltd Inc.</title>
+  <title>JRAltd Inc. — Software, Maker Designs &amp; Creative Tech</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="JRAltd Inc. — Official website of Jeremy Allen. Android apps (Flip Note), Microsoft Outlook add-ins (Email Sticky Notes), Windows tools, Windows 11 custom cursor &amp; icon themes, and 3D print designs.">
+  <meta name="description" content="JRAltd Inc. — Software, Maker Designs &amp; Creative Tech by Jeremy Allen. Android apps (Flip Note), Microsoft Outlook &amp; Gmail add-ins, Windows tools &amp; Neon Tech themes, functional 3D prints, and AI music.">
   <!-- Open Graph / Social Sharing -->
-  <meta property="og:title" content="JRAltd Inc. — Digital Content, Apps &amp; 3D Print Design">
-  <meta property="og:description" content="Official website of Jeremy Allen. Android apps, Microsoft Outlook &amp; Gmail productivity add-ins, Windows tools &amp; Neon Tech themes, and functional 3D prints.">
+  <meta property="og:title" content="JRAltd Inc. — Software, Maker Designs &amp; Creative Tech">
+  <meta property="og:description" content="Official website of Jeremy Allen. Android apps, Microsoft Outlook &amp; Gmail productivity add-ins, Windows tools &amp; Neon Tech themes, functional 3D prints, and AI music.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://jraltdinc.us/">
   <meta property="og:image" content="https://jraltdinc.us/header.png">
@@ -24,19 +24,124 @@
       --bg: #0a0e17;
       --bg-alt: #10151f;
       --cyan: #2fd8ef;
+      --lime: #78ff5b;
       --text: #e6f1f5;
       --muted: #9db0bb;
     }
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: 'Segoe UI', Arial, sans-serif;
+      font-family: 'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
       background: var(--bg);
       color: var(--text);
     }
-    header img {
+    .site-header {
+      position: relative;
+      overflow: hidden;
+      background-color: var(--bg);
+      padding: 1.85rem 1.5rem;
+    }
+    .site-header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(10, 14, 23, 0.96) 0%,
+          rgba(10, 14, 23, 0.90) 48%,
+          rgba(10, 14, 23, 0.62) 82%,
+          rgba(10, 14, 23, 0.50) 100%
+        ),
+        url("images/header-neontech-bg.jpg") right center / cover no-repeat;
+      pointer-events: none;
+    }
+    .site-header::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 2px;
+      background: linear-gradient(90deg, var(--cyan) 0%, var(--cyan) 45%, var(--lime) 80%, rgba(120, 255, 91, 0.15) 100%);
+    }
+    .site-header-inner {
+      position: relative;
+      z-index: 1;
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+    }
+    .site-header-logo {
+      flex-shrink: 0;
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      box-shadow: 0 0 24px rgba(47, 216, 239, 0.28), 0 6px 16px rgba(0, 0, 0, 0.45);
+    }
+    .site-header-logo img {
       width: 100%;
+      height: 100%;
       display: block;
+      border-radius: 50%;
+    }
+    .site-header-text {
+      min-width: 0;
+    }
+    .site-header h1 {
+      margin: 0;
+      font-size: clamp(1.55rem, 3vw, 2.1rem);
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: #f3faff;
+      line-height: 1.15;
+    }
+    .site-subtitle {
+      margin: 0.3rem 0 0;
+      font-size: clamp(0.95rem, 1.7vw, 1.08rem);
+      color: #d0e5ee;
+      font-weight: 500;
+      line-height: 1.4;
+    }
+    .site-meta {
+      margin: 0.5rem 0 0;
+      font-size: 0.82rem;
+      color: #87a3b2;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem 0.5rem;
+    }
+    .site-meta .sep {
+      color: rgba(47, 216, 239, 0.5);
+    }
+    @media (max-width: 640px) {
+      .site-header {
+        padding: 1.4rem 1.15rem;
+      }
+      .site-header::before {
+        background:
+          linear-gradient(
+            180deg,
+            rgba(10, 14, 23, 0.84) 0%,
+            rgba(10, 14, 23, 0.94) 100%
+          ),
+          url("images/header-neontech-bg.jpg") right center / cover no-repeat;
+      }
+      .site-header-inner {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.85rem;
+      }
+      .site-header-logo {
+        width: 72px;
+        height: 72px;
+      }
+      .site-meta {
+        justify-content: center;
+      }
     }
     nav {
       background: var(--bg-alt);
@@ -224,8 +329,27 @@
   </style>
 </head>
 <body>
-  <header>
-    <img src="header.png" alt="JRAltd_Inc - Digital Content Creator and 3D Print Design">
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-header-logo">
+        <img src="images/JRAltd_Inc_Logo_512.png" alt="JRAltd Inc. logo" width="84" height="84">
+      </div>
+      <div class="site-header-text">
+        <h1>JRAltd Inc.</h1>
+        <p class="site-subtitle">Software, Maker Designs &amp; Creative Tech</p>
+        <div class="site-meta">
+          <span>Jeremy Allen</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span>Apps &amp; Mail Add-ins</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span>Windows Tools &amp; Themes</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span>3D Prints</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span>AI Music</span>
+        </div>
+      </div>
+    </div>
   </header>
   <nav>
     <a href="#apps">Android Apps</a>
